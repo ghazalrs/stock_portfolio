@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Portfolio of Stocks
+{% endblock %}
+
+{% block main %}
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Symbol</th>
+            <th scope="col">Shares</th>
+            <th scope="col">Price</th>
+            <th scope="col">TOTAL</th>
+            <th scope="col">Cash</th>
+            <th scope="col">TOTAL</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for  in  %}
+        <tr>
+            <td>{{ symbol }}</td>
+            <td>{{ shares }}</td>
+            <td>{{ price }}</td>
+            <td>{{ total }}</td>
+            <td>{{ cash }}</td>
+            <td>{{ balance }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
